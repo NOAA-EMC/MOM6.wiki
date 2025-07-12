@@ -16,5 +16,5 @@ This is the [EMC](https://www.emc.ncep.noaa.gov/emc.php) fork of the [Modular Oc
    - Once this branch (i.e., `emc_work`) gets updated, `dev/emc` branch gets updated via a PR and these two branches are synced.
     
 ### Remarks:
-- See [MOM6 documentation posted here.](https://mom6.readthedocs.io/en/main/index.html
+- See [MOM6 documentation posted here.](https://mom6.readthedocs.io/en/main/index.html)
 - The [MOM6-examples wiki](https://github.com/NOAA-GFDL/MOM6-examples/wiki) is also a great resource.
