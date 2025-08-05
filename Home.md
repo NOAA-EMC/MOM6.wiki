@@ -13,7 +13,9 @@ This is the [EMC](https://www.emc.ncep.noaa.gov/emc.php) fork of the [Modular Oc
 2. `emc_work` branch is EMC's _developmental_ branch. Whose purpose is to:
    - Collect all the updates from/within the EMC.
    - Coordinate these updates with the [MOM6 consortium](https://mom6.readthedocs.io/en/main/api/generated/pages/Testing.html#consortium-testing) via a PR to the `main` branch of [mom-ocean/MOM6.](https://github.com/mom-ocean/MOM6)
-   - Once this branch (i.e., `emc_work`) gets updated, `dev/emc` branch gets updated via a PR and these two branches are synced.
+   - Once this branch (i.e., `emc_work`) gets updated
+     - `dev/emc` branch gets updated via a PR.
+     - Then these two branches get synced.
     
 ### Remarks:
 - See [MOM6 documentation posted here.](https://mom6.readthedocs.io/en/main/index.html)
